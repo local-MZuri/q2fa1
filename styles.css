@@ -1,0 +1,57 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: rgba(244, 241, 241, 0.977);
+}
+#wrapper{
+    width:65%;
+    margin:0 auto;
+    padding:15px;
+    background-color: white;
+}
+#tagline{
+    text-align: center;
+}
+#foot{
+    font-style: italic;
+    text-align: center;
+}
+header, footer{
+    background-color: navy;
+    text-align:center;
+    padding:1em;
+    margin-bottom: 30px;
+    color: white;
+}
+nav{
+    float: right;
+    width:30%;
+    background-color: lightgray;
+    padding:8px;
+    margin-right:6px;
+    margin-left:10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: navy;
+}
+
+nav a:hover{
+    color:darkblue;
+    font-weight: bold;
+}
+
+nav a:visited{
+    color:darkgray;
+}
+
+p{
+    text-align: justify;
+}
+
+span{
+    color: rgb(54, 101, 26);
+    font-weight: bold;
+}
